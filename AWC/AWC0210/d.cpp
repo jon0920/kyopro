@@ -17,6 +17,7 @@ int main(){
     rep(i,n){
         int a, b;
         cin >> a >> b;
+        a %= m, b %= m;
         vector<mint> ndp(m);
         rep(j,m){
             int na = (j + a) % m;
